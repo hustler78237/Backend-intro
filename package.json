@@ -1,0 +1,14 @@
+{
+  "name": "backend-intro",
+  "version": "1.0.0",
+  "description": "this is our backend intro project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Rohit",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
